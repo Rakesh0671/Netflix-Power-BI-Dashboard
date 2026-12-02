@@ -136,7 +136,8 @@ netflix-powerbi-dashboard/
 ## Author
 
 **RAKESH SAHOO** 
-Data Analyst | Power BI | SQL | Excel | Python
+
+'Data Analyst | Power BI | SQL | Excel | Python'
 
 https://www.linkedin.com/in/rakesh-kumar-sahoo-039a75210/
 
