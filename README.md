@@ -115,19 +115,7 @@ netflix-powerbi-dashboard/
 5. Use the slicers to filter by release year, country, content type, and rating.
 6. Select chart elements to cross-filter other visuals where interactions are enabled.
 
-## Screenshots
 
-Add clear screenshots of each report page to the `screenshots/` folder and embed them below. Suggested filenames:
-
-- `dashboard-1-content-overview.png`
-- `dashboard-2-global-distribution.png`
-- `dashboard-3-content-growth.png`
-
-Example:
-
-```markdown
-![Content Overview](screenshots/dashboard-1-content-overview.png)
-```
 
 ## Limitations & Notes
 
@@ -147,10 +135,10 @@ Example:
 
 ## Author
 
-**Your Name**  
+**RAKESH SAHOO** 
 Data Analyst | Power BI | SQL | Excel | Python
 
-Update this section with your LinkedIn and portfolio links.
+https://www.linkedin.com/in/rakesh-kumar-sahoo-039a75210/
 
 ---
 
